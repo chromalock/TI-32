@@ -6,7 +6,7 @@
 
 ## Documentation
 
-Read the DOCUMENTATION.md file
+Read the [DOCUMENTATION.md](./documentation.md) file
 
 ## Video
 [![YouTube](http://i.ytimg.com/vi/Bicjxl4EcJg/hqdefault.jpg)](https://www.youtube.com/watch?v=Bicjxl4EcJg)
